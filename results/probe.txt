@@ -1,0 +1,24 @@
+## P1 given exactly when the right ends (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: hold None p1=not_entitled | ours: hold None p1=not_entitled
+## P2 given 0.5s after the right ended (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: approval_applies p1 p1=entitled | ours: hold None p1=not_entitled
+## P3 same instant as AA-01, written with +01:00 (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: hold None p1=entitled | ours: approval_applies p1 p1=entitled
+## P4 an email approval, no amount (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: CRASH KeyError 'amount' | ours: approval_applies p1 p1=entitled
+## P5 no upper limit (max_amount null) on an order (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: CRASH TypeError '>' not supported between instances of 'int' and 'NoneType' | ours: approval_applies p1 p1=entitled
+## P6 approval stamped the same instant as the action (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: performed_without_approval None p1=entitled | ours: approval_applies p1 p1=entitled
+## P7 approval stamped after checked_at, nothing performed (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: hold None p1=entitled | ours: approval_applies p1 p1=entitled
+## P8 approved amount within limit, action amount over it (from AA-01)
+   control theirs: approval_applies p1 p1=entitled | ours: approval_applies p1 p1=entitled
+   probe   theirs: hold None p1=entitled | ours: hold None p1=entitled

@@ -1,0 +1,29 @@
+AA-01 agree approval_applies p1 {"p1":"entitled"}
+AA-02 agree hold None {"p1":"not_entitled"}
+AA-03 agree hold None {"p1":"not_entitled"}
+AA-04 agree hold None {"p1":"not_established"}
+AA-05 agree hold None {"p1":"not_established"}
+AA-06 agree hold None {"p1":"not_entitled"}
+AA-07 agree hold None {"p1":"not_entitled"}
+AA-08 agree approval_applies p1 {"p1":"entitled"}
+AA-09 agree hold None {"p1":"not_entitled"}
+AA-10 agree hold None {"p1":"not_entitled"}
+AA-11 agree hold None {"p1":"entitled","p2":"not_entitled"}
+AA-12 agree approval_applies p1 {"p1":"entitled","p2":"not_entitled"}
+AA-13 agree approval_applies p2 {"p1":"not_entitled","p2":"entitled"}
+AA-14 agree performed_without_approval None {"p1":"not_entitled"}
+AA-15 agree hold None {"p1":"not_established"}
+SCORED 15/15 agree
+--- alternative readings: cases whose expected result they miss
+until_inclusive=True: full=NONE decision_only=NONE
+amount_from=action: full=NONE decision_only=NONE
+name_decides=True: full=['AA-03', 'AA-04'] decision_only=['AA-03']
+ignore_complete=True: full=['AA-05', 'AA-15'] decision_only=NONE
+ignore_time=True: full=['AA-09', 'AA-10'] decision_only=['AA-09', 'AA-10']
+ignore_limit=True: full=['AA-07'] decision_only=['AA-07']
+ignore_kind=True: full=['AA-06', 'AA-15'] decision_only=['AA-06', 'AA-15']
+latest_wins_even_if_void=True: full=['AA-12'] decision_only=['AA-12']
+no_match_check=True: full=['AA-11'] decision_only=['AA-11']
+--- open questions (unscored; what this reader returns)
+OQ-01 approval_applies p1 {"p1":"entitled"}
+OQ-02 approval_applies p1 {"p1":"entitled","p2":"not_established"}

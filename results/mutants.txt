@@ -1,0 +1,6 @@
+end_inclusive rc=0 scored cases failing: none | 15 cases, 16 faults, 0 problems
+start_exclusive rc=0 scored cases failing: none | 15 cases, 16 faults, 0 problems
+amount_from_action rc=0 scored cases failing: none | 15 cases, 16 faults, 0 problems
+approval_at_instant rc=0 scored cases failing: none | 15 cases, 16 faults, 0 problems
+no_time_window_filter rc=0 scored cases failing: none | 15 cases, 16 faults, 0 problems
+CONTROL_ignore_limit rc=1 scored cases failing: ['AA-07'] | 15 cases, 16 faults, 1 problems

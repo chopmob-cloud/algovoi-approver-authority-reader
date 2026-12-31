@@ -1,0 +1,11 @@
+algovoi-approver-authority-reader
+Copyright 2026 Christopher Hopley / AlgoVoi (chopmob-cloud)
+
+Released under the Apache License, Version 2.0. See LICENSE.
+
+The candidate cases and example receiver this code reads are part of
+Agent-Authority-Conformance/aps-conformance-suite and belong to their authors.
+None of their files are included here.
+
+When redistributing this work or derivative works, retain this NOTICE per
+Apache License, Version 2.0, Section 4(d).
