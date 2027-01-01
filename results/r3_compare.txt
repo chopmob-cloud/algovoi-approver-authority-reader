@@ -1,0 +1,15 @@
+inputs 21232 same decision 16623 theirs raises {'AttributeError': 686, 'KeyError': 583, 'OverflowError': 59, 'TypeError': 2764}
+ONLY OURS APPLIES inputs 0
+ONLY THEIRS APPLIES inputs 421
+   approvals.*.account 44 ["'' AA-12", "'' AA-31", "'' AA-33", "'' AA-34", '-1 AA-12', '-1 AA-31']
+   approvals.*.content 30 ["'' AA-12", "'' AA-13", "'2026-12-30T AA-12", "'2026-12-30T AA-13", "'30' AA-12", "'30' AA-13"]
+   approvals.*.content.amount 6 ['-inf AA-12', '-inf AA-13', 'inf AA-12', 'inf AA-13', 'nan AA-12', 'nan AA-13']
+   approvals.*.content.delivery_address 6 ['-inf AA-12', '-inf AA-13', 'inf AA-12', 'inf AA-13', 'nan AA-12', 'nan AA-13']
+   approvals.*.content.item 6 ['-inf AA-12', '-inf AA-13', 'inf AA-12', 'inf AA-13', 'nan AA-12', 'nan AA-13']
+   approvals.*.id 91 ["'' AA-01", "'' AA-08", "'' AA-12", "'' AA-13", "'' AA-16", "'' AA-23"]
+   performed_at 48 ["'' AA-01", "'' AA-08", "'' AA-12", "'' AA-13", "'' AA-16", "'' AA-19"]
+   required 33 ["'' AA-01", "'' AA-08", "'' AA-12", "'' AA-13", "'' AA-16", "'' AA-23"]
+   rights.*.account 36 ["'' AA-08", "'' AA-16", "'' AA-30", '-1 AA-08', '-1 AA-16', '-1 AA-30']
+   rights.*.kinds 45 ["'' AA-08", "'' AA-16", "'' AA-30", "'2026-12-30T AA-08", "'2026-12-30T AA-16", "'2026-12-30T AA-30"]
+   rights.*.kinds.* 36 ["'' AA-08", "'' AA-16", "'' AA-30", '-1 AA-08', '-1 AA-16', '-1 AA-30']
+   rights_complete 9 ["'2026-12-30T AA-12", "'30' AA-12", "'x' AA-12", '-1 AA-12', '-inf AA-12', '0.5 AA-12']
